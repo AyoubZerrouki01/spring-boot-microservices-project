@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: etudiant-service
+  cloud:
+    config:
+      uri: http://config:8889
+      fail-fast: true
+

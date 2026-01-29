@@ -1,0 +1,3 @@
+docker run --name mysgbd -p 3308:3306 -d-e MYSQL_ROOT_PASSWORD=root mysql:8.4
+mysql -uroot -p
+docker build --tag myapp:v0 .

@@ -1,0 +1,16 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: gateway-service
+
+  cloud:
+    gateway:
+      routes:
+        - id: etude-service
+          uri: http://localhost:8084
+          predicates:
+            - Path=/api/etude/**
+          filters:
+            - StripPrefix=1

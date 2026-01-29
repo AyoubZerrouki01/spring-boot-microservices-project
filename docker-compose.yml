@@ -1,0 +1,19 @@
+version: "3.8"
+
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: mysql_module
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: module_db
+    ports:
+      - "3306:3306"
+
+  module-service:
+    build: ./Module
+    container_name: module_service
+    ports:
+      - "8085:8085"
+    depends_on:
+      - mysql

@@ -1,0 +1,14 @@
+docker run --name mysgbd -p 3308:3306 -d -n isganet-e MYSQL_ROOT_PASSWORD=root mysql:8.4
+mysql -uroot -p
+create fichier jar
+docker build --tag myapp:v0 .
+-----------------------------------demarage container---------------
+docker run --name myapp -p 8088:8088 myapp:v0
+docker network ls 
+docker ps
+docker network connect isganet(network) b1b(container)
+docker network inspect isganet 
+docker run --name myapp -p 8088:8088 --network isganet myapp:v0
+-----------------------------------demarage container ---------------
+docker ps -a 
+docker start 10e
